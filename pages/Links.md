@@ -65,6 +65,17 @@
 - udemy.com / [Game Design Courses](https://www.udemy.com/courses/design/game-design/)
 - [Importance of Flow in Game Design](https://www.linkedin.com/pulse/importance-flow-game-design-alan-dennis/)
 - ScienceFriday.com / [Rewards And Neurotransmitters: How Games Can Affect Your Brain](https://www.sciencefriday.com/educational-resources/rewards-and-neurotransmitters/)
+- [Forging Trees and the Power of Constraints](https://www.linkedin.com/posts/gautamdabral1999_games-gamedesign-gamedevelopment-activity-7393312291099815936-5Elv/)
+- [[Not] Fun in Real Life | Video Games](https://www.linkedin.com/posts/sergeivasjuk_the-game-design-paradox-turning-pain-into-activity-7393603423620763649-4oS_/)
+- [Essential Game Design Patterns](https://www.linkedin.com/posts/aslashcev_essential-game-design-patterns-key-patterns-activity-7389632215065989120-r9St/)
+- Valadria / [⏱ How long should your game be?](https://www.valadria.com/how-long-should-your-game-be/)
+- [50 Game Design Skills](https://www.linkedin.com/posts/aslashcev_50-game-design-skills-%F0%9D%9F%AD-designing-core-activity-7376558692931936256-MU_p/)
+- Хабр / [Что влияет на аддиктивность игры?](https://habr.com/ru/articles/804197/)
+- Хабр / [Как создавать нарратив через механику — истории без текста](https://habr.com/ru/articles/926066/)
+- Хабр / [Интересные решения геймдизайна: шаблон объединения разных функций в одном объекте](https://habr.com/ru/articles/910610/)
+- StopGame / [Как так вышло, что про игры пишут все, кроме Гейм-Дизайнеров?](https://stopgame.ru/blogs/topic/117942/kak_tak_vyshlo_chto_pro_igry_pishut_vse_krome_geym_dizaynerov)
+- Хабр / [Кобо Абэ: Бездонный источник вдохновения геймдизайнера Хидэо Кодзимы](https://habr.com/ru/articles/886172/)
+- Dev.Mag / [11 Tips for making a fun platformer](http://devmag.org.za/2011/01/18/11-tips-for-making-a-fun-platformer/)
 
 # Psych
 
@@ -101,3 +112,10 @@
    - [Gaming Enthusiasts or Gaming Addicts](https://www.reddit.com/r/truegaming/comments/41pg8m/gaming_enthusiasts_or_gaming_addicts/)
    - [Are profit-driven decisions ruining gaming, or is this just how the industry works?](https://www.reddit.com/r/truegaming/comments/1iifnyz/are_profitdriven_decisions_ruining_gaming_or_is/?show=original)
 - [r/gamedesign](https://www.reddit.com/r/gamedesign/)
+
+# People
+
+- Peter Douglas Molyneux
+   - Википедия / [Молиньё, Питер](https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BB%D0%B8%D0%BD%D1%8C%D1%91,_%D0%9F%D0%B8%D1%82%D0%B5%D1%80)
+   - Skillbox Media / [Биография Питера Молиньё — создателя Fable, Black & White, The Movies, Dungeon Keeper и других игр](https://skillbox.ru/media/gamedev/obyknovennyy-charodey-piter-moline-ego-zhizn-igry-i-fokusy/)
+   - App2top / [Книги: на русском вышло жизнеописание Питера Молинье, автора серий Populus, Black & White и Fable](https://app2top.ru/knigi/knigi-na-russkom-vy-shlo-zhizneopisanie-pitera-molin-e-avtora-serij-populus-black-white-i-fable1-208273.html)
