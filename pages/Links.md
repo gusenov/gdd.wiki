@@ -106,6 +106,8 @@
 - LPGenerator.ru / [Как дофамин увеличивает прибыль разработчиков компьютерных игр?](https://lpgenerator.ru/blog/2015/01/21/kak-dofamin-uvelichivaet-pribyl-razrabotchikov-kompyuternyh-igr/)
 - Lenta.ru / [Многопользовательские игры способствуют выработке "гормона счастья"](https://lenta.ru/news/2006/07/05/addiction/)
 - [Психическая травма вызывает повышение импульсивности в модели игровой зависимости, изменяя обмен дофамина и серотонина в префронтальной коре](https://journals.eco-vector.com/RCF/article/view/568121/ru_RU)
+- 4PDA / [Инди-разработчики: игровая индустрия эксплуатирует психику геймеров](https://4pda.to/2025/11/27/449908/indi_razrabotchiki_igrovaya_industriya_ekspluatiruet_psikhiku_gejmerov/)
+   - *Дофаминовые механизмы лежат в основе веселья во всех играх, включая настольные.*
 
 # Community
 
