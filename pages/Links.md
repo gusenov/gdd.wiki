@@ -76,6 +76,7 @@
 - StopGame / [Как так вышло, что про игры пишут все, кроме Гейм-Дизайнеров?](https://stopgame.ru/blogs/topic/117942/kak_tak_vyshlo_chto_pro_igry_pishut_vse_krome_geym_dizaynerov)
 - Хабр / [Кобо Абэ: Бездонный источник вдохновения геймдизайнера Хидэо Кодзимы](https://habr.com/ru/articles/886172/)
 - Dev.Mag / [11 Tips for making a fun platformer](http://devmag.org.za/2011/01/18/11-tips-for-making-a-fun-platformer/)
+- [Why We Play Video Games?](https://www.linkedin.com/posts/sergeivasjuk_why-we-play-video-games-not-every-player-activity-7394690595824312320-QtAQ/)
 
 # Psych
 
