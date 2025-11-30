@@ -77,6 +77,8 @@
 - Хабр / [Кобо Абэ: Бездонный источник вдохновения геймдизайнера Хидэо Кодзимы](https://habr.com/ru/articles/886172/)
 - Dev.Mag / [11 Tips for making a fun platformer](http://devmag.org.za/2011/01/18/11-tips-for-making-a-fun-platformer/)
 - [Why We Play Video Games?](https://www.linkedin.com/posts/sergeivasjuk_why-we-play-video-games-not-every-player-activity-7394690595824312320-QtAQ/)
+- iXBT / [Создатель Counter-Strike объяснил, что ему не нравится в современных играх](https://ixbt.games/news/2025/07/14/sozdatel-counter-strike-obyasnil-cto-emu-ne-nravitsya-v-sovremennyx-igrax.html)
+   - *Если кто-то играет в нашу игру, может быть, часов десять, а потом бросает — это успех. Я не хочу, чтобы люди играли по 100 часов*
 
 # Psych
 
