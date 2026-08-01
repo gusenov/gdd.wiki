@@ -21,6 +21,10 @@
 - [Compulsion loop (core loop)](https://en.wikipedia.org/wiki/Compulsion_loop)  *is a habitual chain of activities that will be repeated by the user to cause them to continue the activity. Typically, this loop is designed to create a neurochemical reward in the user such as the release of dopamine.*
 - [Player character](https://en.wikipedia.org/wiki/Player_character)  *is a fictional character in a video game or tabletop role-playing game whose actions are controlled by a player rather than the rules of the game.*
 
+# Difficulty
+
+- [There is no wrong way to make games. Just make something delightful for a real type of person](https://www.linkedin.com/posts/ifyouwillem_gamedev-indiedev-gamedevelopment-share-7487948602020081664-KwVN/)
+
 # misc.
 
 - [DTF](https://dtf.ru)
